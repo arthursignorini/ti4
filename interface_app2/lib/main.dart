@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'theme.dart';
-import 'screens/login_screen.dart';
-import 'screens/dashboard_screen.dart';
-import 'screens/questions_screen.dart';
-import 'screens/history_screen.dart';
-import 'screens/suggestions_screen.dart';
+import 'front/theme.dart';
+import 'front/screens/login_screen.dart';
+import 'front/screens/dashboard_screen.dart';
+import 'front/screens/questions_screen.dart';
+import 'front/screens/history_screen.dart';
+import 'front/screens/suggestions_screen.dart';
 
 void main() {
   runApp(const MainApp());
